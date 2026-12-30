@@ -1,0 +1,7 @@
+.workbuddy/
+unipus-probe-*.json
+unipus-audio-sample-*.bin
+unipus-homework-diag-*.json
+*.log
+.DS_Store
+Thumbs.db
