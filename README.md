@@ -22,7 +22,7 @@
 
 1. 在浏览器安装 [Tampermonkey（篡改猴）](https://www.tampermonkey.net/)；Edge 需在 `edge://extensions/` →「篡改猴」→「详细信息」中打开 **「允许用户脚本」**
 2. 安装主脚本（二选一）：
-   - 从 GreasyFork 安装（推荐，可自动更新）：见仓库首页链接
+   - 从 GreasyFork 安装（推荐，可自动更新）：发布后把脚本页链接补充到此处
    - 直接把 [`unipus-homework-helper.user.js`](unipus-homework-helper.user.js) 拖进浏览器窗口，在油猴确认页点「安装」
 3. 首次打开 U校园时若弹出跨源访问提示，选择 **「总是允许全部域名」**（脚本需要跨域下载音频并调用你配置的 AI 接口）
 4. 可选：遇到页面适配问题时，再启用 [`unipus-homework-probe.user.js`](unipus-homework-probe.user.js) 采集脱敏结构快照
